@@ -28,6 +28,7 @@ Our mods include the Kijbev help panel: Right Ctrl + F12 opens and closes a list
 | Mod | What it is |
 |---|---|
 | AgriWeather | Torque & Terrain's weather panel and soil moisture model as a separate mod, without the driving changes. |
+| First-Person Cab View | Shows your own character in the first-person view, in the clothes you chose: hands on the steering wheel and feet on the pedals in the cab, and your body, legs and feet when you look down on foot. Built for head tracking, so the view stays wherever your head puts it. |
 
 ## Contact
 
