@@ -2,7 +2,7 @@
 
 Farming Simulator 25 script mods, made by a husband and wife team. Website: [kijbev-modding.com](https://kijbev-modding.com)
 
-Our mods are published on the official GIANTS ModHub and are free to download and use. A mod that cannot go on ModHub for licensing reasons is published here instead, with its source and its license.
+Our mods are published on the official GIANTS ModHub and are free to download and use. Mods that are not on ModHub are published here instead, each with its license.
 
 ## Live on ModHub
 
@@ -21,12 +21,12 @@ Our mods include the Kijbev help panel: Right Ctrl + F12 opens and closes a list
 | Mod | What it does |
 |---|---|
 | [To Pasture And Back, RL Edition](https://github.com/Kijbev/FS25_ToPastureAndBack_RL) | To Pasture And Back for [Realistic Livestock RM](https://github.com/rittermod/FS25_RealisticLivestockRM), maintained by rittermod: on the pasture every animal keeps its breed, age, sex and ear tags. It inherits the GPL from Realistic Livestock RM, so it is published here, with its source. |
+| [Torque & Terrain](https://github.com/Kijbev/FS25_TorqueAndTerrain) | Changes how weight, power, grip and ground behave: soft soil gives under a machine's weight, heavy machines compact the soil, and horsepower matters. Free to use under its own license; [mod page](https://kijbev-modding.com/mods/torque-and-terrain) with guides. |
 
 ## In development
 
 | Mod | What it is |
 |---|---|
-| Torque & Terrain | A physics overhaul: soft soil gives under a machine's weight, heavy machines compact the soil, and horsepower matters. |
 | AgriWeather | Torque & Terrain's weather panel and soil moisture model as a separate mod, without the driving changes. |
 
 ## Contact
